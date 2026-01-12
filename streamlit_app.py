@@ -7,7 +7,7 @@ from datetime import datetime
 
 # デザイン設定（あなたの好みの色を反映）
 ALERT_COLOR = "#47ffd1"
-st.set_page_config(page_title="ThinkPad 監視パネル", layout="wide")
+st.set_page_config(page_title="在庫管理パネル", layout="wide")
 
 # カスタムCSS（ちかちかしない、暗くならない設定）
 st.markdown(f"""
