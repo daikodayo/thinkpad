@@ -50,6 +50,7 @@ products = [
     {"name": "13枚目: X13 Gen2 (512G/A)", "url": "https://www.be-stock.com/shop/un20wls86x-a004t-set.html"},
     {"name": "14枚目: dynabook G83/HS", "url": "https://www.be-stock.com/shop2/t-a6g9hsfad521-b004-set.html"},
     {"name": "15枚目: LIFEBOOK U9311/F", "url": "https://www.be-stock.com/shop2/f-fmvu34013-b002-set.html"},
+    {"name": "16枚目: dynabook G83/HS (16GB 256SSD 多分これ買う)", "url": "https://www.be-stock.com/shop2/t-a6g9hsfad521-b005-set.html"},
     {"name": "Amazon: XPPen Artist 12", "url": "https://www.amazon.co.jp/dp/B09HKTYBV2", "type": "amazon"}
 ]
 
