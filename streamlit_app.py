@@ -81,7 +81,7 @@ def get_data():
     return results
 
 # タイトル表示
-st.title("ThinkPad 在庫監視 Web")
+st.title("在庫管理 Web")
 if st.button('今すぐ更新'):
     st.rerun()
 
